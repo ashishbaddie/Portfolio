@@ -1,0 +1,23 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  html { scroll-behavior: smooth; background: #080D14; }
+  body { @apply bg-bg font-sans text-ink antialiased; overflow-x: hidden; }
+  h1, h2, h3 { @apply font-display; line-height: 0.95; letter-spacing: -0.03em; }
+  section { scroll-margin-top: 0; }
+  #projects, #experience, #contact { scroll-margin-top: calc(64px - clamp(64px, 10vw, 130px)); }
+  a:focus-visible, button:focus-visible { outline: 2px solid #C6F36A; outline-offset: 3px; }
+}
+@layer components {
+  .wrap { @apply mx-auto w-full max-w-[1360px] px-[clamp(16px,4vw,56px)]; }
+  .sec { @apply border-b border-line bg-bg py-[clamp(64px,10vw,130px)]; }
+  .label { @apply font-mono text-[.74rem] uppercase tracking-[.08em] text-mute; }
+  .h2 { @apply mb-[clamp(28px,4vw,56px)] text-[clamp(2rem,5vw,4rem)] font-bold; }
+  .btn { @apply inline-block border border-cy px-[22px] py-3.5 font-mono text-[.78rem] uppercase tracking-[.08em] text-cy transition-colors hover:border-li hover:bg-li hover:text-bg; }
+  .btn-p { @apply bg-cy text-bg; }
+}
+.hero-grid { background: linear-gradient(#1f2f42 1px, transparent 1px) 0 0 / 100% 96px; }
+.sig.ready .fb { display: none; }
+@media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } }
