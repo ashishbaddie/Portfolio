@@ -31,8 +31,8 @@ jobs:
         run: npm run build
         env:
           GITHUB_PAGES: 'true'
-          NEXT_PUBLIC_BASE_PATH: /portfolio
-          NEXT_PUBLIC_SITE_URL: https://ashishbaddie.github.io/portfolio
+          NEXT_PUBLIC_BASE_PATH: /Portfolio
+          NEXT_PUBLIC_SITE_URL: https://ashishbaddie.github.io/Portfolio
       - name: Upload Pages artifact
         uses: actions/upload-pages-artifact@v3
         with:

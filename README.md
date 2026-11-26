@@ -17,10 +17,10 @@ npm run typecheck && npm run lint && npm run build
 - `public/` portrait, resume PDF, project screenshots
 
 ## Deploy (GitHub Pages)
-Push to the `main` branch of `ashishbaddie/portfolio`. The GitHub Actions workflow builds and deploys the static site to:
-`https://ashishbaddie.github.io/portfolio/`
+Push to the `main` branch of `ashishbaddie/Portfolio`. The GitHub Actions workflow builds and deploys the static site to:
+`https://ashishbaddie.github.io/Portfolio/`
 
-To enable deployment, open the repository's **Settings → Pages** and set **Build and deployment → Source** to **GitHub Actions**. The workflow exports the project under `/portfolio`, including its project pages and public assets.
+To enable deployment, open the repository's **Settings → Pages** and set **Build and deployment → Source** to **GitHub Actions**. The workflow exports the project under `/Portfolio`, including its project pages and public assets.
 
 ## Notes
 - The resume PDF in `public/` contains a phone number. Replace the file (same name) to change that.
